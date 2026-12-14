@@ -124,7 +124,6 @@ The fields were created under my personal opinion. It doesn't mean that this fol
 | Nami Sumida              | https://namisumida.github.io/                                                 | Interactive |
 | Nathan Yau               | https://flowingdata.com/                                                      | Mastermind  |
 | Nikita Rokotyan          | https://rokotyan.com/                                                         | Interactive |
-| Nina Krug                | https://www.ninakrug.de/                                                      | Designer    |
 | Pablo Robles             | http://www.josepablorobles.com/                                               | Maps        |
 | Peter Cook               | https://www.peterrcook.com/                                                   | Interactive |
 | Prinz Magtulis           | https://www.prinzmagtulis.com/                                                | Interactive |
