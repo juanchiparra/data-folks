@@ -1150,15 +1150,6 @@ export const folks: Folk[] = [
     },
   },
   {
-    id: 145,
-    data: {
-      name: "Nina Krug",
-      page: "https://www.ninakrug.de/",
-      type: "designer",
-      image: images["/src/lib/images/nina-krug.webp"].default,
-    },
-  },
-  {
     id: 146,
     data: {
       name: "Italo de Oliveira",
