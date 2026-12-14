@@ -80,15 +80,6 @@ export const jobs: Job[] = [
     date: "2026-10-23",
   },
   {
-    id: 9,
-    title: "Senior Information Designer",
-    company: "LINK",
-    location: "Charleston, USA",
-    type: "Full-time",
-    url: "https://job-boards.greenhouse.io/link/jobs/5452701008",
-    date: "2026-10-29",
-  },
-  {
     id: 10,
     title: "Cartographic Designer, Apple Maps",
     company: "Apple",
@@ -135,5 +126,14 @@ export const jobs: Job[] = [
     url: "https://careers.telegraph.co.uk/jobs/job-details/Data-Journalist-London",
     date: "2026-11-16",
     expires: "2026-11-22",
+  },
+  {
+    id: 15,
+    title: "Graphics Reporter",
+    company: "The Guardian",
+    location: "New York, USA",
+    type: "Full-time",
+    url: "https://workwithus.theguardian.com/job-search/editorial/new-york-new-york-united-states/graphics-reporter/1409",
+    date: "2026-12-14",
   },
 ];
